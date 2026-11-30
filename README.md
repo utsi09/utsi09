@@ -19,7 +19,6 @@ ROS 2 Humble, C++, Python
 - [sensor_watchdog](https://github.com/utsi09/sensor_watchdog) : 실차에서 센서 드라이버 죽으면 systemd 로 다시 띄우는 와치독. 실차 테스트함
 - [autonomous_vehicle_monitor](https://github.com/utsi09/autonomous_vehicle_monitor) : 비헤이비어 트리로 센서 고장 판단하는 모니터 (ICCAS 논문 쪽)
 - [face_aware_3dbbox](https://github.com/utsi09/face_aware_3dbbox) : 보이는 면 추정해서 3D bbox 위치 보정
-- [lanelet2_to_xodr](https://github.com/utsi09/lanelet2_to_xodr), [kiss-icp2pcd](https://github.com/utsi09/kiss-icp2pcd) : CARLA 디지털 트윈 맵 만들 때 쓴 변환 스크립트
 - [stm32-autosar-study](https://github.com/utsi09/stm32-autosar-study) : STM32 에 AUTOSAR 구조 흉내내서 BSW 직접 짜보는 공부
 - [algorithm-study](https://github.com/utsi09/algorithm-study) : 알고리즘 문제 풀이
 
