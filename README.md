@@ -2,6 +2,7 @@
 
 🎓 성균관대 석사과정 졸업 (CNR Lab)  
 🚗 자율주행차 Fail-Safe · CARLA 디지털 트윈
+
 🛠️ ROS 2 Humble · C++ · Python  
 💼 **현재 구직 중입니다**
 
