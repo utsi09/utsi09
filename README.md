@@ -1,10 +1,9 @@
 # Eum Taewook
 
-성균관대 석사과정 졸업 (CNR Lab). 자율주행차 fail-safe, CARLA 디지털 트윈, 3D bbox 인지
-
-현재 구직중입니다.
-
-ROS 2 Humble, C++, Python
+🎓 성균관대 석사과정 졸업 (CNR Lab)  
+🚗 자율주행차 fail-safe · CARLA 디지털 트윈 · 3D bbox 인지  
+🛠️ ROS 2 Humble · C++ · Python  
+💼 **현재 구직 중입니다**
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Say-gRoAAAAJ&hl=ko&oi=sra)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@TaewookSKKU)
