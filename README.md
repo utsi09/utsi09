@@ -57,3 +57,4 @@
 
 - 백준 : [utsi12345](https://www.acmicpc.net/user/utsi12345)
 - 풀이 : [algorithm-study](https://github.com/utsi09/algorithm-study) (백준, 삼성 SW 기출, HSAT, 프로그래머스. C++)
+- 대회 : 2026 서울대학교 ICPC 참가
