@@ -1,6 +1,7 @@
 # Eum Taewook
 
-성균관대 석사과정 졸업 (CNR Lab). 자율주행차 fail-safe, CARLA 디지털 트윈, 3D bbox 인지  
+성균관대 석사과정 졸업 (CNR Lab). 자율주행차 fail-safe, CARLA 디지털 트윈, 3D bbox 인지
+현재 구직중입니다.
 ROS 2 Humble, C++, Python
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Say-gRoAAAAJ&hl=ko&oi=sra)
@@ -44,10 +45,10 @@ ROS 2 Humble, C++, Python
 
 ## 레포
 
-- [sensor_watchdog](https://github.com/utsi09/sensor_watchdog) : 실차에서 센서 드라이버 죽으면 systemd 로 다시 띄우는 와치독. 실차 테스트함
-- [autonomous_vehicle_monitor](https://github.com/utsi09/autonomous_vehicle_monitor) : 비헤이비어 트리로 센서 고장 판단하는 모니터 (ICCAS 논문 쪽)
+- [sensor_watchdog](https://github.com/utsi09/sensor_watchdog) : 실차에서 센서 드라이버 죽으면 systemd 로 다시 띄우는 와치독. 실차 테스트 완료
+- [autonomous_vehicle_monitor](https://github.com/utsi09/autonomous_vehicle_monitor) : 비헤이비어 트리로 센서 고장 판단하는 모니터 (ICCAS 논문)
 - [face_aware_3dbbox](https://github.com/utsi09/face_aware_3dbbox) : 보이는 면 추정해서 3D bbox 위치 보정
-- [stm32-autosar-study](https://github.com/utsi09/stm32-autosar-study) : STM32 에 AUTOSAR 구조 흉내내서 BSW 직접 짜보는 공부
+- [stm32-autosar-study](https://github.com/utsi09/stm32-autosar-study) : STM32 에 AUTOSAR 구조 참고해 BSW 직접 짜보는 스터디 프로젝트 
 
 ## PS
 
