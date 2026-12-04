@@ -19,10 +19,10 @@
 ## 연구
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b9a0ac44-75c4-4da0-b93d-1f5a647bb6ca" height="220" />
-  <img src="https://github.com/user-attachments/assets/35b3a613-b7fe-44aa-8a4d-b9b4707a2373" height="220" />
+  <img height="220" alt="image" src="https://github.com/user-attachments/assets/0f161d89-ce98-4166-8810-65964ac88c19" />
+  <img height="220" alt="image" src="https://github.com/user-attachments/assets/d2620ce3-7d6b-43fa-b924-1b1da07d3409" />
 </p>
-<p align="center">주행 경로 기반 센서 선택 | 비헤이비어 트리</p>
+<p align="center"> 고장 심각도 기반 고장 진단 모듈 | 기존 방식 비교</p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/673dced5-20fa-43a1-a107-b4ac5472310b" height="240" />
