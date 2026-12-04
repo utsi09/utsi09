@@ -20,9 +20,9 @@
 
 <p align="center">
   <img width="400" height="220" alt="image" src="https://github.com/user-attachments/assets/0f161d89-ce98-4166-8810-65964ac88c19" />
-  <img width="400" height="220" alt="image" src="https://github.com/user-attachments/assets/d2620ce3-7d6b-43fa-b924-1b1da07d3409" />
+  <img width="400" height="220" alt="image" src="https://github.com/user-attachments/assets/38fdb4b0-d222-4977-a75b-bde4b25496c5" />
 </p>
-<p align="center"> 고장 심각도 기반 고장 진단 모듈 | 기존 방식 비교</p>
+<p align="center"> 고장 심각도 기반 고장 진단 모듈 | 시뮬레이터-자율주행SW 연동</p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/673dced5-20fa-43a1-a107-b4ac5472310b" height="240" />
