@@ -70,8 +70,8 @@
 ### 자율주행차 센서 고장 진단 및 대응
 
 <p align="center">
-  <img width="49%" alt="Sensor Monitoring" src="https://github.com/user-attachments/assets/b9a0ac44-75c4-4da0-b93d-1f5a647bb6ca" />
-  <img width="49%" alt="Behavior Tree Fault Detection" src="https://github.com/user-attachments/assets/6ffe708e-cf7b-4eb3-a2e2-513ca58d2adb" />
+  <img height="220" alt="Sensor Monitoring" src="https://github.com/user-attachments/assets/b9a0ac44-75c4-4da0-b93d-1f5a647bb6ca" />
+  <img height="220" alt="Behavior Tree Fault Detection" src="https://github.com/user-attachments/assets/6ffe708e-cf7b-4eb3-a2e2-513ca58d2adb" />
 </p>
 
 <p align="center">
@@ -81,8 +81,8 @@
 ### 실도로 기반 디지털 트윈 구축
 
 <p align="center">
-  <img width="49%" alt="Real Road Environment" src="https://github.com/user-attachments/assets/673dced5-20fa-43a1-a107-b4ac5472310b" />
-  <img width="49%" alt="CARLA Digital Twin Map" src="https://github.com/user-attachments/assets/027af688-d169-4c3f-820c-a88f3aaf37d4" />
+  <img height="220" alt="Real Road Environment" src="https://github.com/user-attachments/assets/673dced5-20fa-43a1-a107-b4ac5472310b" />
+  <img height="220" alt="CARLA Digital Twin Map" src="https://github.com/user-attachments/assets/027af688-d169-4c3f-820c-a88f3aaf37d4" />
 </p>
 
 <p align="center">
@@ -92,8 +92,8 @@
 ### 3차원 객체 위치 추정 및 보정
 
 <p align="center">
-  <img width="49%" alt="Simulation Environment" src="https://github.com/user-attachments/assets/8e975bd6-4195-4c5d-9c57-072b3f3b9ce4" />
-  <img width="49%" alt="3D Bounding Box Refinement" src="https://github.com/user-attachments/assets/0139795d-a2a9-488f-bbf7-27c67f4ba351" />
+  <img height="220" alt="Simulation Environment" src="https://github.com/user-attachments/assets/8e975bd6-4195-4c5d-9c57-072b3f3b9ce4" />
+  <img height="220" alt="3D Bounding Box Refinement" src="https://github.com/user-attachments/assets/0139795d-a2a9-488f-bbf7-27c67f4ba351" />
 </p>
 
 <p align="center">
