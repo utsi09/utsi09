@@ -63,7 +63,7 @@
 | Language | C++ |
 | Practice | 백준 · 삼성 SW 기출 · HSAT · 프로그래머스 |
 | Competition | 2026 서울대학교 SCPC 참가 |
-| Certification | PCCE Lv.4 · PCCP Lv.1 |
+| Certification | PCCE · PCCP |
 
 ## Research Highlights
 
