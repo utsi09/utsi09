@@ -9,6 +9,15 @@
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@TaewookSKKU)
 [![Email](https://img.shields.io/badge/utsi09%40g.skku.edu-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:utsi09@g.skku.edu)
 
+## Problem Solving
+
+[![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=utsi12345)](https://solved.ac/profile/utsi12345)
+
+- 백준 : [utsi12345](https://www.acmicpc.net/user/utsi12345)
+- 풀이 : [algorithm-study](https://github.com/utsi09/algorithm-study) (백준, 삼성 SW 기출, HSAT, 프로그래머스. C++)
+- 대회 : 2026 서울대학교 SCPC 참가
+- 자격증 : PCCE, PCCP
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=HWZhuI2dCxg">
     <img src="https://img.youtube.com/vi/HWZhuI2dCxg/maxresdefault.jpg" width="100%" alt="Proposed Fail-Safe System vs. Stock Autoware (CARLA) 데모 영상" />
@@ -51,11 +60,4 @@
 - [face_aware_3dbbox](https://github.com/utsi09/face_aware_3dbbox) : 보이는 면 추정해서 3D bbox 위치 보정
 - [stm32-autosar-study](https://github.com/utsi09/stm32-autosar-study) : STM32 에 AUTOSAR 구조 참고해 BSW 직접 짜보는 스터디 프로젝트 
 
-## Problem Solving
 
-[![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=utsi12345)](https://solved.ac/profile/utsi12345)
-
-- 백준 : [utsi12345](https://www.acmicpc.net/user/utsi12345)
-- 풀이 : [algorithm-study](https://github.com/utsi09/algorithm-study) (백준, 삼성 SW 기출, HSAT, 프로그래머스. C++)
-- 대회 : 2026 서울대학교 SCPC 참가
-- 자격증 : PCCE, PCCP
