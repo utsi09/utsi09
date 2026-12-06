@@ -17,6 +17,8 @@
 - 대회 : 2026 서울대학교 SCPC 참가
 - 자격증 : PCCE, PCCP
 
+## 졸업 주제
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=HWZhuI2dCxg">
     <img src="https://img.youtube.com/vi/HWZhuI2dCxg/maxresdefault.jpg" width="100%" alt="Proposed Fail-Safe System vs. Stock Autoware (CARLA) 데모 영상" />
