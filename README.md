@@ -92,8 +92,8 @@
 ### 3차원 객체 위치 추정 및 보정
 
 <p align="center">
-  <img height="220" alt="Simulation Environment" src="https://github.com/user-attachments/assets/8e975bd6-4195-4c5d-9c57-072b3f3b9ce4" />
-  <img height="220" alt="3D Bounding Box Refinement" src="https://github.com/user-attachments/assets/0139795d-a2a9-488f-bbf7-27c67f4ba351" />
+  <img height="185" alt="Simulation Environment" src="https://github.com/user-attachments/assets/8e975bd6-4195-4c5d-9c57-072b3f3b9ce4" />
+  <img height="185" alt="3D Bounding Box Refinement" src="https://github.com/user-attachments/assets/0139795d-a2a9-488f-bbf7-27c67f4ba351" />
 </p>
 
 <p align="center">
