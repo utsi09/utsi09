@@ -26,6 +26,9 @@
 </p>
 <p align="center">▶ <a href="https://www.youtube.com/watch?v=HWZhuI2dCxg">데모 영상</a> : 제안한 fail-safe 시스템 vs 기본 Autoware (CARLA)</p>
 
+자율주행차의 센서가 고장 났을 때 무조건 정차하는 것이 아니라, 고장 정도와 주변 도로 상황에 따라 주행을 유지하거나 안전한 장소로 이동해 정차하는 시스템을 개발했습니다. 
+총 3,070회의 시뮬레이션 실험을 통해 기존 방식과 성능을 비교하고 안전성을 검증했습니다.
+
 ## 연구
 
 <p align="center">
