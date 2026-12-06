@@ -51,7 +51,7 @@
 - [face_aware_3dbbox](https://github.com/utsi09/face_aware_3dbbox) : 보이는 면 추정해서 3D bbox 위치 보정
 - [stm32-autosar-study](https://github.com/utsi09/stm32-autosar-study) : STM32 에 AUTOSAR 구조 참고해 BSW 직접 짜보는 스터디 프로젝트 
 
-## PS
+## Problem Solving
 
 [![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=utsi12345)](https://solved.ac/profile/utsi12345)
 
