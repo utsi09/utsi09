@@ -20,9 +20,9 @@
 
 <p align="center">
   <img width="400" height="220" alt="Image" src="https://github.com/user-attachments/assets/b9a0ac44-75c4-4da0-b93d-1f5a647bb6ca" />
-  <img width="400" height="220" alt="image" src="https://github.com/user-attachments/assets/38fdb4b0-d222-4977-a75b-bde4b25496c5" />
+  <img width="400" height="220" alt="Image" src="https://github.com/user-attachments/assets/6ffe708e-cf7b-4eb3-a2e2-513ca58d2adb" />
 </p>
-<p align="center"> 주행 기반 중요 센서 모니터링 | 시뮬레이터-자율주행SW 연동</p>
+<p align="center"> 주행 기반 중요 센서 모니터링 | 행동 트리 기반 고장 감지 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/673dced5-20fa-43a1-a107-b4ac5472310b" height="240" />
