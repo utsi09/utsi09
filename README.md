@@ -51,7 +51,7 @@
 | 제목 | 학회 | 역할 |
 |---|---|:---:|
 | [Real-time Sensor Diagnosis and Behavior Tree-based Fault Handling Framework using ROS2 CDR Data Parsing](https://doi.org/10.1109/UR69537.2026.11626748) | UR 2026 (IEEE Xplore) | 제1저자 |
-| [Behavior Tree-Based Fail-Safe Mechanism for Autonomous Vehicles Using Digital Twin](https://ieeexplore.ieee.org/document/11301083) | ICCAS 2025 (IEEE Xplore) | 제1저자 |
+| [Behavior Tree-Based Fail-Safe Mechanism for Autonomous Vehicles Using Digital Twin](https://ieeexplore.ieee.org/document/11301083) | ICCAS 2025 | 제1저자 |
 | [Building CARLA Digital Twin Maps Directly from LiDAR-Only Point Clouds](https://isis-kiis.org/?page_id=1288) | ISIS 2025 | 제1저자 |
 | [LiDAR 보정 신뢰도 피드백 기반 적응적 3D 다중 객체 추적](https://ksae.org/journal_list/search_index.php?mode=view&sid=59436) | KSAE Spring 2026 | 제1저자 |
 | [HD Map 기반 CARLA 시뮬레이터 초정밀 디지털트윈 맵 생성](https://www.earticle.net/Article/A474109) | KITS Fall 2025 | 제1저자 |
