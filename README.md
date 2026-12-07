@@ -20,11 +20,6 @@
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@TaewookSKKU)
 [![Email](https://img.shields.io/badge/utsi09%40g.skku.edu-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:utsi09@g.skku.edu)
 
-## Key Achievements
-
-| 시뮬레이션 실험 | 제1저자 논문 | 전체 학술 실적 |
-| :---: | :---: | :---: |
-| **3,070회** | **8편** | **14편** |
 
 ## Featured Project
 
